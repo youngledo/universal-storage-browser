@@ -34,6 +34,11 @@
 
 > 后续功能持续添加中...
 
+
+### 社区版
+
+下载链接：[发行版](https://gitee.com/youngledo/universal-storage-browser-ce/releases)
+
 ### 💎 升级到专业版
 
 - **定价**: ¥29 / 买断永久使用（支持小版本更新）
