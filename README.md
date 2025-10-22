@@ -44,6 +44,8 @@
 - **购买**: [点击购买许可证](#) *(即将推出)*
 - **激活**: 应用内菜单 → 帮助 → 激活许可证
 
+体验licence：[test_license.json](https://gitee.com/youngledo/universal-storage-browser-ce/blob/master/test_license.json)
+
 ---
 
 ## ✨ 主要特性
