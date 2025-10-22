@@ -1,0 +1,15 @@
+{
+  "licenseKey" : "DC6A-37D6-C7C4-4C51",
+  "type" : "PROFESSIONAL",
+  "userId" : "test@example.com",
+  "userName" : "测试用户",
+  "issuedAt" : "2025-10-22T11:32:06.9068",
+  "expiryDate" : "2026-03-31T23:59:59",
+  "machineId" : null,
+  "enabledFeatures" : [ "BATCH_OPERATIONS", "TASK_MANAGEMENT", "UNLIMITED_CONNECTIONS", "ADVANCED_PROGRESS", "ADVANCED_UI" ],
+  "signature" : "PjBC03fzsBbEH55uL/IX2bZc9EbPOGjI3Uj2fexReVdFh2s9/j4SX9s0iCC68UXIEeX9tN5Q+FlUvag/e1/TqLAXpO1o4euJUSa1j1apwO0WqlRdVpKZn0vwEst6uIQvbtAwltJIzDhG6xOqTs1jBv7DXgdMrfVmrHCvyaw/kwiM2kKciKNGxmq+moRZEjrabH6o6CKy1bD480zwr6X1ObRnbH1FkN1DUacoPrdifgi+JrGNLReF3TbvjieAq2tqvoJDlur379QRnF5fmjhQP9k7Zuj/aBAXvHnsf0S3AW3FCCizNE80ubExzJZYDJM6WAZt5/sRfWufhd5sgPbL4w==",
+  "dataForSignature" : "DC6A-37D6-C7C4-4C51|PROFESSIONAL|test@example.com|测试用户|2025-10-22T11:32:06.906800|2026-03-31T23:59:59|null|[BATCH_OPERATIONS, TASK_MANAGEMENT, UNLIMITED_CONNECTIONS, ADVANCED_PROGRESS, ADVANCED_UI]",
+  "expired" : false,
+  "displayInfo" : "许可证类型: 专业版\n用户: 测试用户 (test@example.com)\n到期时间: 2026-03-31T23:59:59\n启用功能数: 5\n",
+  "valid" : true
+}
