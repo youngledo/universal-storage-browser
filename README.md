@@ -14,7 +14,7 @@
 | 版本 | 许可证 | 说明 |
 |------|--------|------|
 | **社区版** | MIT License | 开源免费，基础功能完整可用 |
-| **专业版** | 商业许可证 | 解锁高级功能，一次性付费 ¥29 |
+| **专业版** | 商业许可 | 联系youngledo@qq.com |
 
 ### 功能对比
 
@@ -40,9 +40,7 @@
 
 ### 💎 升级到专业版
 
-- **定价**: ¥29 / 买断永久使用（支持小版本更新）
-- **购买**: [点击购买许可证](#) *(即将推出)*
-- **激活**: 应用内菜单 → 帮助 → 激活许可证
+联系youngledo@qq.com
 
 体验licence：[test_license.json](https://gitee.com/youngledo/universal-storage-browser-ce/blob/master/test_license.json)
 
